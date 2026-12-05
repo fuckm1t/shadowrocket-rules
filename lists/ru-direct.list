@@ -1,6 +1,6 @@
 # Российские сервисы - DIRECT
 # Источник: runetfreedom/russia-v2ray-rules-dat (geosite-category-ru, geosite-ru-available-only-inside)
-# Записей: 896
+# Записей: 897
 .1917live.red
 .24h.tv
 .2gis.ae
@@ -470,6 +470,7 @@
 .ozonru.me
 .ozonusercontent.com
 .paywb.com
+.payzonaecom.com
 .perekrestok.com
 .pixonic.com
 .pobeda.page
