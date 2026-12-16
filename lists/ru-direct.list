@@ -1,6 +1,7 @@
 # Российские сервисы - DIRECT
 # Источник: runetfreedom/russia-v2ray-rules-dat (geosite-category-ru, geosite-ru-available-only-inside)
-# Записей: 904
+# Записей: 906
+.1440.space
 .1917live.red
 .24h.tv
 .2gis.ae
@@ -287,6 +288,7 @@
 .icqtutor.com
 .icqvideo.com
 .ideco.dev
+.imob.is
 .it-territory.com
 .ivi.tv
 .ivicdn.tv
