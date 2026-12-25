@@ -1,6 +1,6 @@
 # Российские сервисы - DIRECT
 # Источник: runetfreedom/russia-v2ray-rules-dat (geosite-category-ru, geosite-ru-available-only-inside)
-# Записей: 907
+# Записей: 908
 .1440.space
 .1917live.red
 .24h.tv
@@ -125,6 +125,7 @@
 .de-rt.org
 .de-rtnews.com
 .de-rtnews.net
+.delta-dubbing.online
 .dert.online
 .dert.site
 .dert.tech
