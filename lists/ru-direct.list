@@ -1,6 +1,6 @@
 # Российские сервисы - DIRECT
 # Источник: runetfreedom/russia-v2ray-rules-dat (geosite-category-ru, geosite-ru-available-only-inside)
-# Записей: 908
+# Записей: 910
 .1440.space
 .1917live.red
 .24h.tv
@@ -377,6 +377,7 @@
 .maritimebank.com
 .mcc250.pub.3gppnetwork.org
 .mcs.st
+.mediascope.net
 .medrocket.me
 .medsi.com
 .medsi.pro
@@ -831,6 +832,7 @@
 .xn--p1ai
 .ya.cc
 .yadi.sk
+.yadro.com
 .yads.tech
 .yandex
 .yandex-ad.cn
