@@ -1,6 +1,6 @@
 # Заблокированные в РФ домены - через VPN
 # Источник: runetfreedom/russia-v2ray-rules-dat (geosite-ru-blocked)
-# Записей: 72946
+# Записей: 72891
 .0.torlink.site
 .0001xhamster.com
 .003.su
@@ -298,7 +298,6 @@
 .162gp.ru
 .163avtoshkola.ru
 .163med-sprawka.ru
-.1669655317.rsc.cdn77.org
 .16coinsxmas.top
 .16honeys.com
 .16kr.cc
@@ -408,6 +407,7 @@
 .1dzapk.com
 .1dzapp.com
 .1dzer.ru
+.1e100.net
 .1edudporf.ru
 .1eduinforf.ru
 .1elst.ru
@@ -964,6 +964,7 @@
 .20pupnpro.com
 .20superblazinghot.top
 .21.bordel.house
+.21.by
 .21.doramalive.la
 .211spb.ru
 .215.landing-to-arkada.com
@@ -1225,7 +1226,6 @@
 .2sea.su
 .2see.xyz
 .2shah.ru
-.2shared.com
 .2spborig.ru
 .2stavropol.ru
 .2studrf.ru
@@ -1392,7 +1392,6 @@
 .388542.annacdn.cc
 .38med.online
 .38med.ru
-.397fa4f07d-hosting.gitbook.io
 .397redirect.com
 .39n.store
 .39v.click
@@ -1609,8 +1608,6 @@
 .4italka.su
 .4k-film.cyou
 .4k-video.online
-.4k.new4k.cc
-.4k.new4k.net
 .4kcfnm.com
 .4kfilm.click
 .4kfilm.cyou
@@ -1772,7 +1769,7 @@
 .5ymail.com
 .6-45.kz
 .6-k.ru
-.6.aircell.cc
+.6.aircel.me
 .6.animerem.org
 .6.doramaworld.org
 .6.top4top.net
@@ -1866,6 +1863,7 @@
 .75porn.net
 .76detsad.ru
 .76school.ru
+.7745.by
 .77bestdpo.ru
 .77p.fun
 .77redirect.com
@@ -2029,7 +2027,6 @@
 .9.viptorpro.com
 .9020.live
 .90288.amarkets.company
-.905iptv.com
 .9093.ru
 .90s-eurodance.ru
 .90z.buzz
@@ -2068,6 +2065,7 @@
 .96opt.ru
 .96rc.biz
 .973.landing-for-gama.com
+.97dounai.top
 .97x.buzz
 .9801.amarkets.company
 .9820.ru
@@ -2344,7 +2342,6 @@
 .abbdsm.com
 .abbytime.com
 .abc-multimedia.com
-.abc.go.com
 .abc.net.au
 .abc.run2me.top
 .abc.run2me.xyz
@@ -2399,6 +2396,7 @@
 .abs8192.dreamwidth.org
 .abscity.ru
 .absentismo-laboral.com
+.absinth.com
 .abskursk.ru
 .absoljutnyj-hischnik-2025.swezhak.su
 .absolutex-men.ru
@@ -2418,6 +2416,7 @@
 .abwa-online.org
 .abxxx.com
 .abyhom.com
+.abzas.net
 .ac-barnaul.ru
 .ac-diagnostic.ru
 .ac-generators.ru
@@ -2462,7 +2461,6 @@
 .accords-land.top
 .accordtt.ru
 .account.wbgames.com
-.accounts.google.com
 .accruebrokerlimited.com
 .accruelimited.com
 .accryosurgery.org
@@ -2527,7 +2525,6 @@
 .act-vpn.uptodown.com
 .actbio.ru
 .actingstudio.ru
-.actionaid.org
 .actiontours.ru
 .activaplatform.com
 .activasolutionen.com
@@ -2873,6 +2870,7 @@
 .agora.legal
 .agora.md
 .agorakoeln.de
+.agos.com.tr
 .agosdip.ru
 .agpuhov.ru
 .agr.ashoo.ac
@@ -3044,7 +3042,6 @@
 .airports-kja.ru
 .airsolutions.club
 .airspirit.ru
-.airvpn.org
 .ais-grp.ru
 .ais-sp.ru
 .aisalesconversionlt.com
@@ -3103,6 +3100,8 @@
 .akademklubb.ru
 .akado-connect.ru
 .akaihentai.com
+.akamaiedge.net
+.akamaitechnologies.com
 .akame-ga-kill-animego.ru
 .akame-ga-kiru-jut.su
 .akasa.ru
@@ -3223,6 +3222,7 @@
 .albatros-dveri.ru
 .alberta.ca
 .albertawork.com
+.albicla.com
 .albico.ru
 .albiongranit.ru
 .albionoil-limited.net
@@ -3274,6 +3274,7 @@
 .alevelclub.online
 .alevelclub.ru
 .alevgroup.ru
+.alevibektasi.org
 .alex-alu.fr
 .alex-ekx.github.io
 .alex-lesly.ru
@@ -3346,7 +3347,6 @@
 .ali-gatie-solution.com
 .alianskadrovic.ru
 .alibaba18.cc
-.alicdn.com
 .alice-vpn.com
 .alice-vpn.info
 .alice.co.nz
@@ -3375,6 +3375,7 @@
 .alisonlamantia.com
 .alivegore.com
 .aljabran.com
+.aljazeera.net
 .alkanight-174.ru
 .alkas.lt
 .alkilapp.com
@@ -4023,7 +4024,6 @@
 .amp-spark-delta.top
 .amp-vodyara112.ru
 .amp-vodyara412.ru
-.amp.cloudflare.com
 .amp1-vodkin.ru
 .amperkom.ru
 .ampersand-rings.ru
@@ -4156,7 +4156,6 @@
 .analxxx.club
 .analxxx.one
 .analyse-velanovasolution.com
-.analytics-proxy.hubspoteventtracking-na2.net
 .analyticsandfinancehub.com
 .analyzezone.icu
 .anamalia.ru
@@ -4283,7 +4282,6 @@
 .anicolect.ru
 .anicult.tv
 .anidub.com
-.anidub.live
 .anidub.pro
 .anidub.tv
 .anifap.com
@@ -4401,6 +4399,7 @@
 .animego.kim
 .animego.page
 .animego.sbs
+.animego.watch
 .animego.work
 .animego.world
 .animegogor.ru
@@ -4513,6 +4512,7 @@
 .anonymouse.us
 .anonymousemail.me
 .anonymousspeech.com
+.anonymox.net
 .anonymster.com
 .anora-2024.swezhak.su
 .anoukc.ru
@@ -4539,7 +4539,6 @@
 .antennadv.ru
 .anteymebel.ru
 .anthonysmall.ru
-.anthropic.com
 .anti-katsap.blogspot.com
 .anti-nds-service.ru
 .anti-xrist.blogspot.com
@@ -4552,7 +4551,6 @@
 .antifriz.tv
 .antifriztv.net
 .antiglobalism.blogspot.com
-.antigravity-unleash.goog
 .antiguabarbuda.ru
 .antijob.media
 .antik-kharkov.com
@@ -4707,19 +4705,15 @@
 .aphorism-citation.ru
 .aphroditeporntube.com
 .api-dashboard.search.brave.com
-.api.aionlabs.ai
-.api.airforce
 .api.app.prod.grazie.aws.intellij.net
 .api.github.com
 .api.home-connect.com
-.api.iconify.design
-.api.open-meteo.com
+.api.ivideon.com
+.api.protonvpn.ch
 .api.pwnedpasswords.com
 .api.radarr.video
 .api.turbovpn.co
-.api.xkiro.com
 .api174.ru
-.api3.siftscience.com
 .apia-world.org
 .apicecorebit.com
 .apitb13.com
@@ -4758,14 +4752,12 @@
 .app.amplitude.com
 .app.argos.marketing
 .app.argosclub.net
-.app.atntvv.cc
 .app.claystack.com
 .app.crossdressing.com
 .app.daddyhunt.com
+.app.developer.here.com
 .app.indapills.org
-.app.loops.so
 .app.m3u.in
-.app.new4k.cc
 .app.nomiagrouplimited.com
 .app.nude-moon.skin
 .app.paraswap.io
@@ -4805,6 +4797,7 @@
 .appstorrent.ru
 .apptv.space
 .appyo.xyz
+.appzplanet.com
 .apr-technology.ru
 .apravda.com
 .apreal-samara.ru
@@ -4854,6 +4847,7 @@
 .arabvid5.cyou
 .aragon.skin
 .arahkata.com
+.aramazd.livejournal.com
 .aramse.com
 .aratai.ru
 .arazsadovod.online
@@ -5096,7 +5090,6 @@
 .arsmi.es
 .arsnews.ru
 .arstaeco.com
-.arstechnica.com
 .arsteklo.ru
 .arstudia.ru
 .arsvitae.ru
@@ -5280,7 +5273,6 @@
 .ashemaletube.nl
 .ashemaletube3.com
 .ashemaletv.com
-.ashingtonpost.com
 .ashvalecoreflow-software.com
 .ashvalecoreflow.org
 .asia-foto.ru
@@ -5516,6 +5508,7 @@
 .atep-college.ru
 .atesh.media
 .atex73.ru
+.atheistalliance.org
 .athenavo.com
 .athenaxholdings.kvm3.com
 .atis-professional.ru
@@ -5628,7 +5621,6 @@
 .atv-moto.ru
 .atv.ru
 .atvgaz.ru
-.atwm0.r.a.d.sendibm1.com
 .atx13.online
 .atxmarket.com
 .atz-passport.ru
@@ -5781,7 +5773,6 @@
 .autel-ukraine.com.ua
 .authbright.org
 .authenticchemicals.com
-.authentik.error-reporting.a7k.io
 .author.online-knigi.com
 .autism22.ru
 .autizm-ketomama.ru
@@ -5841,6 +5832,7 @@
 .autodeskforum.ru
 .autodif.ru
 .autodiff.ru
+.autoevolution.com
 .autofault.click
 .autofromde.ru
 .autogame.site
@@ -5878,6 +5870,7 @@
 .autorynki.ru
 .autoservice-asia.ru
 .autoservice-motorland.ru
+.autoset.by
 .autoshield.pro
 .autoshina27.ru
 .autosrogeliohuemac.com
@@ -6229,7 +6222,7 @@
 .az.pornoyukle.sbs
 .az.zebraboss.com
 .az111.ru
-.azadaz.org
+.azad-hye.blogspot.com
 .azadinform.az
 .azadliq.org
 .azarius.net
@@ -6257,12 +6250,10 @@
 .azcsare.com
 .azena.co.nz
 .azent.ru
-.azerbaycansaati.tv
 .azerbaycanvolta.az
 .azerforum.com
 .azerki.net
 .azerporno.me
-.azertag.az
 .azeta-sa.com
 .azgals.com
 .azgard-etalon.website
@@ -6690,7 +6681,6 @@
 .bangerscrib.com
 .bangklad.com
 .bangkokcuties.com
-.bangumi.moe
 .bangusa.com
 .baniabox.ru
 .baniizh.ru
@@ -6717,6 +6707,7 @@
 .banzai-rub.ru
 .banzainp2.com
 .banzayfoto.ru
+.baptist.by
 .bapunest.online
 .bapunest.ru
 .bar-1.biz
@@ -6976,7 +6967,6 @@
 .bcc.chat
 .bcc.lodr.buzz
 .bcc.top-sofosbuvir2.ru
-.bccdc.ca
 .bcclub.ru
 .bccondofinders.com
 .bcd.transy-msk.xyz
@@ -7337,9 +7327,12 @@
 .belagrosnab.ru
 .belamitour.com
 .belarus-skandalu.blogspot.com
+.belarus.by
+.belaruskidom.eu
 .belarustheatre.com
 .belatra-games.com
 .belaya-korova.ru
+.belbazar24.by
 .belbuck.ru
 .beldmt.ru
 .beldomua.org
@@ -7378,6 +7371,7 @@
 .bellona.org
 .bellotube.com
 .belmovie.by
+.belnovosti.by
 .belomor24.cc
 .beloppystralsystem.com
 .belot.bg
@@ -7396,6 +7390,7 @@
 .belsorriso.ru
 .belstat.gov.by
 .belstores.ru
+.beltelecom.by
 .belthara.info
 .beltlight-msk.ru
 .beltrexplatform-software.com
@@ -7689,7 +7684,6 @@
 .bextra-dynamic-solution.com
 .beyeonics.com
 .beyond.hg-cdn.com
-.beyondexgay.com
 .beyxwslinysgxfqp.7vnllyl7h70g.xyz
 .bez-depoff.ru
 .bez-povoda-flowers.ru
@@ -7896,7 +7890,6 @@
 .bigmax77.top
 .bigmikiesautosales.com
 .bigmir.net
-.bigmodel.cn
 .bignance.biz
 .bignaturaltits.pics
 .bignicetits.com
@@ -7938,6 +7931,7 @@
 .bigwebs.ru
 .bihumle.stron-tm.ru
 .bihus.info
+.bii.by
 .biinarium.com
 .biinarium.ru
 .bikeregistrada.com.br
@@ -8039,6 +8033,7 @@
 .birds.ongames.su
 .birdz.life
 .bireto-nits.ru
+.birgun.net
 .birja-truda.ru
 .birlimag.ru
 .birmancatz.com
@@ -8152,7 +8147,6 @@
 .bitcointoken.pw
 .bitcoinultrax.com
 .bitcoinxsolution.com
-.bitcomet.com
 .bitcore-360-platform.com
 .bitcore-360platform.com
 .bitcore.network
@@ -8262,6 +8256,7 @@
 .bitterluxury.ru
 .bitthrive.org
 .bittmine.pro
+.bittornado.com
 .bittrow.com
 .bittruefinance.live
 .bitva-ex.ru
@@ -8391,7 +8386,6 @@
 .bj247.cc
 .bjbdjs.com
 .bjdwlgs.com
-.bjnews.com.cn
 .bjzhikun.com
 .bk.by
 .bk1x.mobi
@@ -8470,7 +8464,6 @@
 .blau.moscow
 .blaze.game
 .blaze4und.org
-.blazeapi.org
 .blazemarkets.com
 .blazinbuffalo.top
 .blazonguitars.ru
@@ -8583,6 +8576,7 @@
 .blog.babich.me
 .blog.beagrie.com
 .blog.browserscan.net
+.blog.counter-strike.net
 .blog.curry143.com
 .blog.daniyar.info
 .blog.dmncsn1.workers.dev
@@ -8684,6 +8678,7 @@
 .blueprintoptions.com
 .bluequbit-ai.net
 .bluequbittradingapp.net
+.blueskyswimwear.com
 .bluestockpips.com
 .bluestoneluxent.net
 .bluesuisse.com
@@ -8714,7 +8709,6 @@
 .bmagaz.net
 .bmarksets.com
 .bmbagency.ru
-.bme.com
 .bmgi.ws
 .bmhouse.moscow
 .bmihk.ru
@@ -9206,7 +9200,6 @@
 .boyzheaven.com
 .bozzo.click
 .bp-auto.ru
-.bp.com
 .bp.icu
 .bp.sotsg.ru
 .bp2020.biz
@@ -9295,6 +9288,7 @@
 .brawlstarsgame.com
 .brazil-fight.ru
 .brazilian-transsexuals.com
+.brazino777.by
 .brazz-girls.com
 .brazz-leaked.com
 .brazz-new.com
@@ -9716,7 +9710,6 @@
 .budweisbar.ru
 .bufet.net
 .bufet74.ru
-.buffstreams.sx
 .bug.org.ua
 .bugabooks.com
 .bugelo.com
@@ -10026,6 +10019,7 @@
 .byp-global.com
 .bypasscensorship.org
 .byphex.com
+.bypol.org
 .byromi.com
 .byrutor.info
 .bysex.live
@@ -10124,7 +10118,6 @@
 .cab.4sytetrading.com
 .cab.acc-room.ru
 .cab.ltdfargix.com
-.cabar.asia
 .cabinet.azaforex.com
 .cabinet.insta-forex.com
 .cabinet.instaforex.net
@@ -10269,7 +10262,6 @@
 .cams.youdesir.com
 .camsastarss.shop
 .camsbay.net
-.camscanner.com
 .camsclips.co
 .camscommunity.com
 .camseek.tv
@@ -10396,7 +10388,6 @@
 .cardsandcastles.net
 .cardspoint.ru
 .cardvilla.cc
-.career.lenta.com
 .careers.thepinknews.com
 .careers.universalair.aero
 .careershoot.online
@@ -10427,6 +10418,7 @@
 .carpmagazine.ru
 .carro-groce.com
 .carscan24.ru
+.carscoops.com
 .carsellers.ru
 .carsfilterconectores.com
 .carshday.today
@@ -10543,7 +10535,6 @@
 .catalog.longeffect24.org
 .catalystrecycling.ru
 .cataristocat.ru
-.catbox.moe
 .catbux.biz
 .catchado.com
 .catchana.com
@@ -10563,6 +10554,7 @@
 .cathedral.zp.ua
 .catherineii.com
 .cathinonelabs.com
+.catholic.by
 .catholicdeacon.org
 .catieschool.ru
 .catlzo.com
@@ -10638,12 +10630,11 @@
 .cdek-top.ru
 .cdelka21v.ru
 .cdix.com.br
-.cdn-apple.com
 .cdn-telegram.org
 .cdn.24.co.za
 .cdn.betterttv.net
 .cdn.bombahentai.com
-.cdn.fundraiseup.com
+.cdn.cloudflare.net
 .cdn.imagedeliveries.com
 .cdn.jsdelivr.net
 .cdn.laola1.live
@@ -10778,7 +10769,6 @@
 .certifytheweb.com
 .certu.ru
 .cervantes148.ru
-.cervezas.com
 .cerycoi4.ru
 .cerzexapp-soft.com
 .cerzexappsolution.com
@@ -10806,6 +10796,7 @@
 .cezor-lumextech.com
 .cezorlumextech.com
 .cezrustmaxsolution.com
+.cf-ipfs.com
 .cf-strategies.com
 .cf.piped.video
 .cfake.com
@@ -10938,17 +10929,16 @@
 .chastnyjmarketolog.ru
 .chastoozerie.ru
 .chasy-columbus.ru
+.chat-gpt.org
 .chat.com
 .chat.fan2cam.com
 .chat.md
-.chat.zashm.org
 .chat18.top
 .chatasy.com
 .chatbtc-app.com
 .chatgpt.com
 .chatgpt.livekit.cloud
 .chathamhouse.org
-.chatmail.culturanerd.it
 .chatname.net
 .chatsex.xxx
 .chaturbat-sex.su
@@ -11052,7 +11042,6 @@
 .checkityt.top
 .checklive.ru
 .checkoff.top
-.checkout.airwallex.com
 .checkout.buckaroo.nl
 .checkout.rozetkapay.com
 .checkporno.com
@@ -11252,7 +11241,6 @@
 .chinagayxxxcam.cc
 .chinaindustry.biz
 .chinajournal.news
-.chinalawandpolicy.com
 .chinamed.com.kz
 .chinaporn.me
 .chinapornmovie.com
@@ -11339,7 +11327,6 @@
 .choucha9.sbs
 .chowis.ru
 .chpi.info
-.chretiensinclusifs.org
 .chris-rea.ru
 .christ-leather.ru
 .christelpixi.com
@@ -11351,7 +11338,6 @@
 .christinaxu.org
 .christophsbignaturaltits.net
 .christsatonement.com
-.chrlawyers.hk
 .chromastore.biz
 .chromebrowser.ru
 .chronicclub.cc
@@ -11402,6 +11388,7 @@
 .cibroxspace.com
 .cibta.ru
 .cicadaprize.com
+.cicc.org
 .cideck.online
 .cideck.ru
 .cielitorestaurant.com
@@ -11593,7 +11580,6 @@
 .classifieds.russianamerica.com
 .clati11.ru
 .claude.ai
-.claudeusercontent.com
 .clawar.net
 .clayfold.icu
 .clbkminigame.top
@@ -11640,7 +11626,6 @@
 .clibrary.ru
 .clic-clac.ru
 .click-hunter.ru
-.click.mlsend2.com
 .click0kwages.buzz
 .click0rwages.buzz
 .click0tpwages.buzz
@@ -11690,11 +11675,13 @@
 .cloud-tdg.com
 .cloud.mongodb.com
 .cloud.owncube.com
+.cloudapp.azure.com
 .cloudcointech.com
 .cloudfall.com.ua
 .cloudfi.app
 .cloudflare-dns.com
 .cloudflare-ech.com
+.cloudflare.com
 .cloudflareclient.com
 .cloudflarecn.net
 .cloudkgn.cc
@@ -11708,7 +11695,6 @@
 .cloudview.ru
 .cloudviney.com
 .cloudvpn.ai
-.cloudvpn.pro
 .cloudvps.by
 .cloudzsexy.com
 .clounineglobal.com
@@ -11804,7 +11790,6 @@
 .cmix.biz
 .cmknn.ru
 .cmocoins.com
-.cmp2-fra1.steamserver.net
 .cmpkursk.ru
 .cms-dlya-internet-magazina.ru
 .cmsus.com
@@ -11815,7 +11800,6 @@
 .cn.com.ua
 .cn.noxinfluencer.com
 .cn.tubebay.net
-.cna.com.tw
 .cnc-club.ru
 .cnc.dn.ua
 .cneoufa.ru
@@ -11831,6 +11815,7 @@
 .cnstgwe.xn--c1aem.icu
 .cnt-baimak.ru
 .cntly.co
+.cnvax.com
 .co-alarm.ru
 .co.comv.info
 .co167.ru
@@ -11997,6 +11982,7 @@
 .collectordaily.com
 .collectorsmilitaria.com
 .college-pokrovsk.ru
+.collegehumor.com
 .collegerules.com
 .colliderporn.com
 .colombiafuckfest.com
@@ -12092,7 +12078,6 @@
 .community-music.ru
 .community.endnote.com
 .communityforum.stepuplearn.com
-.comoabortar.org
 .comp-msk.ru
 .comp.soft-sys.sas.narkive.com
 .companion-group.ru
@@ -12166,7 +12151,6 @@
 .consciousharvest.org
 .consistencyfitness.fit
 .consistentgrowths.com
-.console.cloud.google.com
 .constantiafood.club
 .constituanta.blogspot.com
 .constluck.co
@@ -12195,7 +12179,6 @@
 .continentguru.com
 .continue-oyk.com
 .continue-rww.com
-.continuwuity.thursdaycouncil.org
 .contrastit.digital
 .control-realty.ru
 .contrtv.ru
@@ -12233,6 +12216,8 @@
 .coolvpnpro.info
 .coomer.su
 .coperatefinance.com
+.copilot-proxy.githubusercontent.com
+.copilot-telemetry.githubusercontent.com
 .copilot.microsoft.com
 .copivest.com
 .copool.vn
@@ -12816,7 +12801,6 @@
 .csgoroll.gg
 .csgorun.gg
 .csgorunn.com
-.csis.org
 .cskashop.ru
 .cskush.ru
 .cslab.space
@@ -12901,7 +12885,6 @@
 .cumforcover.com
 .cumgloryhole.se
 .cumhdporn.com
-.cumhuriyyet.net
 .cumilf.com
 .cumloadedgirls.com
 .cumporn.pics
@@ -12933,7 +12916,6 @@
 .currenttime.tv
 .currentzis.com
 .curseforge.com
-.cursor.sh
 .cursorinfo.co.il
 .cursy-massazha.ru
 .curveshape.digital
@@ -12964,6 +12946,7 @@
 .cvituvxwmb.com
 .cvrg.ru
 .cvsu-trececampus.com
+.cvsweb.openbsd.org
 .cvvboard.cc
 .cvvbrd.club
 .cvvpro.top
@@ -12973,6 +12956,7 @@
 .cwer.life
 .cwer.online
 .cwetf.com
+.cwgl.rutgers.edu
 .cwn24.cc
 .cword.ru
 .cx-isc.top
@@ -12985,6 +12969,7 @@
 .cybatrix.com
 .cyber-elka.ru
 .cyber-yozh.com
+.cyber.harvard.edu
 .cyberarmy.com.ua
 .cyberclass.moscow
 .cyberconnectkw.com
@@ -13085,7 +13070,6 @@
 .d09.buzz
 .d1.ebook.surf
 .d1.ua
-.d12zdz04.na2.hubspotlinks.com
 .d2.ebook.surf
 .d22.buzz
 .d27.buzz
@@ -13131,7 +13115,6 @@
 .dadzoo.com
 .daeilpat.co.kr
 .daemin.org
-.daemon-tools.cc
 .daenemarkheiraten.de
 .daeshintravel.com
 .daesteda.ru
@@ -13162,6 +13145,7 @@
 .dailyearners247.com
 .dailygut.com
 .dailylviv.com
+.dailymail.co.uk
 .dailymedia.news
 .dailymix.in
 .dailymotion.com
@@ -13449,6 +13433,7 @@
 .de.stloe.ru
 .de.vesti.news
 .de.viprow.me
+.de1.vrn36.top
 .dead-pool.vip
 .dead-tv.org
 .dead-vip.ru
@@ -13458,14 +13443,14 @@
 .deadpool-shop.fun
 .deadpool-shop.top
 .deal.by
+.dealer.alutech24.com
 .dealersclub.biz
 .dean.comv.info
 .dearrussian.wtf
 .dearst.ru
 .death2032.dreamwidth.org
 .deathmetal.org
-.deb.kicksecure.com
-.deb.nodesource.com
+.deb.parrotsec.org
 .debaty.sumy.ua
 .debian.map.fastlydns.net
 .debitos-sp-2025.online
@@ -13580,10 +13565,10 @@
 .delfinomosaics.com
 .delfruit.top
 .delice-mebel.ru
-.delighted.com
 .delivery-vodka.ru
 .dell.com
 .dellsolutionsforum.ru
+.delo.by
 .delo.herrutor.site
 .delo.net.ru
 .delo.ua
@@ -13601,7 +13586,6 @@
 .delta-course.org
 .delta-gamma-amp.top
 .delta-technology.ru
-.delta.thelab.uno
 .deltairk.ru
 .deltasonic.com.ua
 .deltastroyshop.ru
@@ -13709,6 +13693,7 @@
 .deputatskaja-sosh.ru
 .der-anzug-solution.com
 .der-fuehrer.org
+.der-postillon.com
 .der-schweigemarsch.de
 .der-stuermer.org
 .deratisation-hainaut.be
@@ -13772,7 +13757,6 @@
 .dest.nude-moon.skin
 .destream.net
 .destroy.forum24.ru
-.destv.me
 .desu.city
 .desu.me
 .desu.work
@@ -14307,7 +14291,6 @@
 .distore.store
 .distributorpompaair.com
 .distrochooser.de
-.distrowatch.com
 .disun.ru
 .disus.ru
 .ditchnow.com
@@ -14474,11 +14457,8 @@
 .dnpr.com.ua
 .dnr-board.com
 .dns-shop.sliderweb.ru
-.dns.alidns.com
 .dns.indapills.org
-.dns.nextdns.io
 .dns2.ray-host.ru
-.dnsleaktest.com
 .dntchita.ru
 .dntpasteur.ru
 .dnttool.ru
@@ -14560,9 +14540,7 @@
 .docs.easygovpn.site
 .docs.netzrun.com
 .docs.netzrun.org
-.docs.openwebui.com
 .docs.preterhuman.net
-.docs.sea-lion.ai
 .docs.sworkle.me
 .docs.teslavpn.shop
 .docs.vpnitochka.site
@@ -14721,6 +14699,7 @@
 .doma-karkasnye-moskva.ru
 .doma72.com
 .domahatv.com
+.domain.by
 .domainchecker.ru
 .domainlines.ru
 .domaizbrusa78.ru
@@ -15031,7 +15010,6 @@
 .dostyp.com.ua
 .dostypbk24.ru
 .dosye.com.ua
-.dosye.org
 .dot-auckasga.ru
 .dota-pay.site
 .dota2bestyolo.com
@@ -15052,8 +15030,8 @@
 .dotjocoin.site
 .dotpays.com
 .dotsmedia.ru
+.dotster.com
 .dottusdt.vip
-.dotvpn.com
 .dotvpn.info
 .dou-malishok.ru
 .dou.ua
@@ -15795,7 +15773,6 @@
 .dys-ta.com
 .dysolay5.ru
 .dysonur.ru
-.dytt8.net
 .dyvojuo0.ru
 .dyvys.info
 .dz.ashoo.bar
@@ -15814,6 +15791,7 @@
 .e-atiso.ru
 .e-ca.cc
 .e-dongjin.net
+.e-dostavka.by
 .e-fest.ru
 .e-getdc.ru
 .e-hentai.org
@@ -16113,6 +16091,7 @@
 .ecci63.ru
 .ecctech.com
 .ecency.com
+.ecequality.org
 .echangevyro-software.com
 .echelon-yield-ai.com
 .echelonyieldai-engine.com
@@ -16226,6 +16205,7 @@
 .economist-ucheba.ru
 .economistua.com
 .economspb.com
+.economy.gov.by
 .economyfund.org.ua
 .economyquiz.live
 .economytimes.ru
@@ -16243,7 +16223,6 @@
 .ecos.finance
 .ecosanitize.ru
 .ecoscrepton.kz
-.ecosen.kz
 .ecosistema2022.ru
 .ecosity.ru
 .ecosminers.com
@@ -16315,7 +16294,6 @@
 .edsgamer.xyz
 .edsro.center
 .edu-bridge.org
-.edu-cisco.org
 .edu-craft.ru
 .edu-digest.ru
 .edu-dlplomysa.com
@@ -16560,7 +16538,6 @@
 .electro-gostpro.ru
 .electromontag-ekb.ru
 .electronauto.ru
-.electronhub.ai
 .electronoff.ua
 .electros.top
 .electroshemax.online
@@ -16653,7 +16630,6 @@
 .elkieco.ru
 .elkinickjr.ru
 .elkrai.ru
-.elkspel.nl
 .elkynever.ru
 .ellaluna.ru
 .elle.ua
@@ -16687,6 +16663,7 @@
 .elsoftware.ru
 .elstore-parfum.ru
 .elt-tsu.ru
+.eluniversal.com
 .elvisadninnn.top
 .elvisnow.biz
 .elxr.store
@@ -16697,7 +16674,6 @@
 .em24.cc
 .ema-led.ru
 .emagiapro.com
-.email-elitedangerous.com
 .email-kometa.com
 .emaporn.com
 .ematejo.com
@@ -16774,6 +16750,7 @@
 .emusic.top
 .emvios.net
 .emwork.ru
+.en-n1.gsupport.support
 .en-pocket-option.com
 .en-sveta.ru
 .en-us.xnxx.place
@@ -16874,6 +16851,7 @@
 .enforcenobles.com
 .eng-films.site
 .eng.caired.ru
+.engadget.com
 .engaygeapp.com
 .engels-dshi4.ru
 .enginclub.ru
@@ -16993,7 +16971,6 @@
 .epicube.su
 .epidemia.moscow
 .epidemz.net.co
-.epik.com
 .epizod.space
 .eplanetbrokers.com
 .eplfocus.com
@@ -17001,7 +16978,6 @@
 .eplus.com.ua
 .epnd48.ru
 .epoch-middle.ru
-.epochtimes.com
 .epochtimes.com.ua
 .epokha.ru
 .eporn.click
@@ -17379,7 +17355,6 @@
 .ethereum-merge.com
 .ethereumxphiprexsolution.com
 .etherluxbitcore-system.com
-.etherscan.io
 .etherumcodetech.com
 .ethicalfinance.ltd
 .ethnobotanica.shop
@@ -17444,6 +17419,7 @@
 .etselectrofishing.com
 .etsy.com
 .etudenn.ru
+.eu-central-1.compute.amazonaws.com
 .eu-dpo.ru
 .eu-iot-prod.aws.tcljd.com
 .eu-objective.online
@@ -17693,6 +17669,7 @@
 .exiporn.com
 .exis-restaurant.de
 .existingstamps.com
+.exitinternational.net
 .exklusi.com
 .exlano.com
 .exlegia-auto.ru
@@ -18318,7 +18295,6 @@
 .fasthashmine.com
 .fastlaneventures.ru
 .fastlinegaiin.com
-.fastly.com
 .fastmoreleadcrm.ru
 .fastnesty.com
 .faston.site
@@ -18427,7 +18403,6 @@
 .fcraketa.ru
 .fcrotor-kassa.ru
 .fcsalov.ru
-.fcstream.cc
 .fctr.cc
 .fcturan.kz
 .fd-rzn.ru
@@ -18493,7 +18468,6 @@
 .felya.net
 .fem-consultation.com
 .fem.mingle.com
-.femagora.org
 .femaledominationworld.com
 .femantiwar.org
 .femarketscorp.com
@@ -18704,7 +18678,6 @@
 .fifagames.org
 .fifaworldcup.icu
 .fifilm.ru
-.fifostream.tv
 .fiftytifty.net
 .fightcampconditioning.com
 .fighting.su
@@ -18731,6 +18704,7 @@
 .files-ru-media.ru-files.com
 .files-ru.ru-files.com
 .files.accessjw.org
+.files.catbox.moe
 .files.doujinshi.info
 .files.fajno.in
 .files.fm
@@ -19736,6 +19710,7 @@
 .format-ua.com
 .formayfuerza.live
 .formcorex.com
+.formercatholic.com
 .formit.icu
 .formmusic.icu
 .formsound.icu
@@ -19838,7 +19813,6 @@
 .forum.lausitzer-trachten.de
 .forum.learnart.eu
 .forum.lega1rc.com
-.forum.lingvolive.com
 .forum.literotica.com
 .forum.live-show.com
 .forum.liveshow.ru
@@ -19905,7 +19879,6 @@
 .forumrush.com
 .forums-gunza-pro.ru
 .forums.creagames.com
-.forums.freebsd.org
 .forums.planetdestiny.com
 .forums.quattroworld.com
 .forums.sailinganarchy.com
@@ -20044,7 +20017,6 @@
 .fr.casmars.ru
 .fr.casmr.ru
 .fr.contactoffice.com
-.fr.de
 .fr.filmatixxx.com
 .fr.gov.by
 .fr.lotbob.ru
@@ -20056,7 +20028,6 @@
 .fr.sloip.ru
 .fr.sotsg.ru
 .fr.videospornosveteranas.com
-.fr1.vrn36.top
 .fr65.biz
 .fragmentfilm.de
 .fragonchik.ru
@@ -20066,6 +20037,7 @@
 .frameimitrex500-platform.com
 .frameinomax-nx.com
 .frameit.icu
+.francemediasmonde.com
 .franch-mechta.ru
 .franch-pro.ru
 .franchbook.ru
@@ -20251,7 +20223,6 @@
 .freeotraboty.ru
 .freepdf.info
 .freephotoporno.com
-.freepik.com
 .freeplanet-vpn.com
 .freeplanetvpn-ru.net
 .freeplanetvpn-rus.net
@@ -20301,12 +20272,12 @@
 .freesliv.net
 .freesmoking.online
 .freesmoking.ru
+.freesocks.org
 .freesofts.ru
 .freespeechdebate.com
 .freespirit.webboard.org
 .freestreams-live.my
 .freestreams-live.top
-.freestreams-live1.com
 .freestreams-live1.se
 .freestreams-live1.top
 .freetexthost.net
@@ -20410,6 +20381,7 @@
 .frisbeefestival.de
 .frisdploms.com
 .friskypizza.ru
+.frkn.org
 .frm24.cc
 .frm48-tkwc.bizg.online
 .frm48-xxwe.biz.net.ru
@@ -20488,7 +20460,6 @@
 .ft77-biz.esti.city
 .ft77.biz
 .ft99.biz
-.ftchinese.com
 .ftfinances.com
 .ftmo.com
 .ftmplus.com
@@ -20863,7 +20834,6 @@
 .gai.3dn.ru
 .gaiasagrada.com
 .gaidarforum.ru
-.gaijin.net
 .gain-boostsystem.com
 .gainbit360.com
 .gainexia.com
@@ -20967,8 +20937,6 @@
 .gameofthrones.site
 .gameport.fun
 .gameport.site
-.gamerguides.com
-.gamersyde.com
 .gametiengviet.com
 .gametoearn.fun
 .gametoparmsnews.ru
@@ -20993,7 +20961,6 @@
 .gapoleten.online
 .gapoleten.ru
 .gapstock.com
-.garagehq.deuxfleurs.fr
 .garant-registratsia.ru
 .garantiaplus.ru
 .garantiya-krasnodar.ru
@@ -21116,6 +21083,7 @@
 .gay-xxx-videos.me
 .gay-xxx.top
 .gay.aebn.com
+.gay.az
 .gay.freecartoons.biz
 .gay.moscow
 .gay.russiansexchat.net
@@ -21571,7 +21539,6 @@
 .geely-avtostyl-severnaya.ru
 .geely-noginsk.ru
 .geely-novgorod.ru
-.geenstijl.nl
 .gefest-elektro.ru
 .gefest74.ru
 .gei.ruskichat.com
@@ -21618,7 +21585,6 @@
 .gemhalla.top
 .gemholic.world
 .gemini.eog.bz
-.gemini.google
 .gemini.google.com
 .geminiglobals.com
 .geminiverse.org
@@ -21646,7 +21612,6 @@
 .gencomics.es
 .genderdysphoria.fyi
 .genderedstupidity.com
-.genderpraatjes.nl
 .gendocs.ru
 .gener.brilliantone.one
 .general-175.31i.online
@@ -21658,6 +21623,7 @@
 .generalfilm.org
 .generalfilm.website
 .generaptor.ovdinfo.legal
+.generation.by
 .generationp.ru
 .generativepieces.com
 .generic24.ru
@@ -21780,7 +21746,6 @@
 .getcamgirls.com
 .getchime.shop
 .getclickshop.ru
-.getcontact.com
 .getdangoodman.com
 .getdaze.shop
 .getfast.space
@@ -21841,7 +21806,6 @@
 .getword.ru
 .getwords.ru
 .getzap.shop
-.getzep.com
 .getzest.shop
 .geuaykdy.ru
 .gevorkstestingsite.com
@@ -22040,7 +22004,6 @@
 .gigaheat.com
 .gigamakse.ru
 .gigant-hall.ru
-.gigantti.fi
 .gigapic.com
 .gigaporno.ru
 .gigapornstars.com
@@ -22164,7 +22127,6 @@
 .gitem.ru
 .giters.com
 .githubcopilot.com
-.githubusercontent.com
 .gitlab.io
 .gitlab.pavlovia.org
 .gitmanga.com
@@ -22356,7 +22318,6 @@
 .glob-news.ru
 .globabasekryptominer.com
 .globalgiving.org
-.globalvoices.org
 .globassetsandassoc.com
 .globaxweb.biz
 .globe-finanx.com
@@ -22539,7 +22500,6 @@
 .goalup.live
 .goasiantube.com
 .goatse.ru
-.goauthentik.io
 .goblins-online.ru
 .goblinscave.com
 .goblinworkshop.ru
@@ -22624,9 +22584,9 @@
 .golato.net
 .golato.tv
 .golaya-pizda.com
+.goldenhorse.org.tw
 .goldenpalace.com
 .goldenrivieracasino.com
-.goldtv.ca
 .golem.herrutor.site
 .golezene.net
 .golfareo.ru
@@ -22778,7 +22738,6 @@
 .goodzips.com
 .google-dino.ru
 .google.avitomoskva.ru
-.googleadservices.com
 .googledino.ru
 .googlestatic.servehttp.com
 .googletagmanager.com
@@ -23126,7 +23085,6 @@
 .gradus40krasnodar.ru
 .graduss24-krd.ru
 .graf-in.com
-.grafana.com
 .grafdryg.biz
 .grafik-s.ru
 .grafinnaphoto.ru
@@ -23347,6 +23305,7 @@
 .grmetod.ru
 .grobenextapro-platform.com
 .grobenextaproplatform.com
+.groenlinks.nl
 .grofss.jimdofree.com
 .grok-ai-system.com
 .grok.com
@@ -23363,7 +23322,6 @@
 .grossberger-maxim.surge.sh
 .grot24.biz
 .grot55.ru
-.group-assistance.uniwire.online
 .group100.ru
 .group35.org
 .group36.org
@@ -23476,7 +23434,6 @@
 .gspanel.net
 .gspd.muzok.net
 .gst-starlinkx-ru03.firebaseapp.com
-.gst.prod.dl.playstation.net
 .gstxfa.com
 .gt-globalmarketing.com
 .gt-markets.com
@@ -23632,7 +23589,6 @@
 .gvidi.ru
 .gvk24.ru
 .gvt1.com
-.gvt2.com
 .gw.ashoo.fun
 .gwaramedia.com
 .gx.ashoo.blue
@@ -23723,8 +23679,9 @@
 .habarovsk.zaochnik.ru
 .habarovsk.zapoy.help
 .haber100.com
+.haberdar.com
 .haberoynat.xyz
-.haberturk.com
+.haberport.com
 .habiteats.com
 .habitek.ru
 .habr.com
@@ -23795,7 +23752,6 @@
 .halmabmdp.com.br
 .halvingai-tech.com
 .halvixen-app.com
-.halyq-uni.kz
 .halzen.ru
 .ham3x.com
 .hamaranta.com
@@ -23886,7 +23842,6 @@
 .happysmoke.ru
 .hapstore.cc
 .haptic.team
-.haqqin.az
 .haqqinda.az
 .har-minar.info
 .har-quliz.world
@@ -23921,7 +23876,6 @@
 .haritonovconsulting.com
 .harlex.pro
 .harleyfestival.ru
-.harleyquinnwidget.net
 .harminar.pro
 .harmonmkt.org
 .harmonworldshares.com
@@ -24053,8 +24007,6 @@
 .hdcumtube.com
 .hdefporn.com
 .hdf-finance.com
-.hdfilme.blog
-.hdfilme.legal
 .hdfoto.co
 .hdgat.com
 .hdgays.com
@@ -24174,6 +24126,7 @@
 .health2blog.com
 .healthcare.by
 .healthpolicyinitiative.com
+.healthright.org.ua
 .healthspirit.ru
 .healthworker.ru
 .healthylifestyleflorida.com
@@ -24512,7 +24465,6 @@
 .herto.info
 .herzporno.net
 .hes-goals.tv
-.hesgoalguide.com
 .hesgoals.top
 .hesgoaltv.tv
 .hessenantique.com
@@ -24659,7 +24611,6 @@
 .hilmapro.in
 .hilmapro.org
 .him-expert.ru
-.him.vip
 .himalaya-herbals.ru
 .himalayas.app
 .himbro.biz
@@ -24961,7 +24912,6 @@
 .homespyvideo.com
 .hometubeporn.com
 .homka2000.ru
-.hommaforum.org
 .homo.xxx
 .homofestivus.ru
 .homoguys.org
@@ -25002,7 +24952,6 @@
 .hookuphotshot.com
 .hoopkings.top
 .hoorgi-bik.ru
-.hootsuite.com
 .hop.filmshd.vip
 .hopeharborsociety.com
 .hopemakers.online
@@ -25065,6 +25014,7 @@
 .hosteldostoevsky.com
 .hostelfusion.ru
 .hostelmakarov.ru
+.hoster.by
 .hostf.info
 .hostfilm.org
 .hostfly.by
@@ -25073,7 +25023,6 @@
 .hosthf.info
 .hostiko.com.ua
 .hosting4you.ru
-.hostinger.com
 .hostvsem.ru
 .hostynnyidvir.org.ua
 .hot-content.ru
@@ -25308,7 +25257,6 @@
 .hr.casvn.ru
 .hr.filmovisex.sbs
 .hr.pornofilmdomaci.sbs
-.hra.am
 .hrabro.od.ua
 .hram-elisaveta.com
 .hram-flot.ru
@@ -25318,6 +25266,7 @@
 .hram.org.ru
 .hramkalitniki.ru
 .hramlomonosov.ru
+.hrantdink.org
 .hrc.cetracgh.org
 .hrc.org
 .hrcspb.ru
@@ -25390,7 +25339,6 @@
 .hsjakg.glutaph.xyz
 .hsogmh.com
 .hsp.kiev.ua
-.hss.gov.nt.ca
 .hstories.ru
 .hstr420.site
 .hstream.moe
@@ -25470,11 +25418,9 @@
 .human-nonhuman.info
 .humanconstanta.by
 .humanconstanta.org
-.humanflow.com
 .humanitarian.novaposhta.ua
 .humanitariancollege.ru
 .humanpsy.ru
-.humanrightsclub.net
 .humanrightsfirst.org
 .humanrightshouse.org
 .humansenses.ru
@@ -25555,6 +25501,7 @@
 .hy.ru-music.online
 .hyaicint-hotel.ru
 .hybityields.click
+.hybrid-analysis.com
 .hycat.ru
 .hycmmarketnest.com
 .hydievpornovideo.cc
@@ -25579,6 +25526,7 @@
 .hype.1617.click
 .hype.1812.games
 .hype52ml.top
+.hypebeast.com
 .hypecloud.ru
 .hypegamenews.ru
 .hyper-crest-ai.com
@@ -25641,6 +25589,7 @@
 .i-rybak.ru
 .i-seek-you.ru
 .i-shop.dp.ua
+.i-smart.by
 .i-store.by
 .i-sux-hd.com
 .i-sux.com
@@ -25669,7 +25618,6 @@
 .i.mix-porn.xyz
 .i.nbnovorossiysk.net
 .i.protorrent.fun
-.i.scdn.co
 .i.top4top.net
 .i.trahkino.pro
 .i.turoktv.run
@@ -25739,6 +25687,7 @@
 .iamsissy.com
 .iamthetravelman.com
 .iandolber.net
+.iappscert.com
 .iasakh.com
 .iasakh.ru
 .iato.ru
@@ -25830,6 +25779,7 @@
 .iconnewmedianetwork.com
 .iconua.com
 .icorp.pro
+.icourse163.org
 .icowatch.live
 .icpex.ru
 .icpipsmarkets.com
@@ -25912,6 +25862,7 @@
 .iexufoh3.cserver.tv
 .if-cis.ru
 .if.downloadbro.xyz
+.ifade.org.tr
 .ifbu.org.ua
 .ifi-heritagecenter.org
 .ifiasa.org
@@ -25964,7 +25915,6 @@
 .ihelp-docs.ru
 .ihentai.com
 .ihousewife.ru
-.ihr.org
 .ihsanpartners.com
 .ihworld.com
 .ii.yakuji.moe
@@ -26089,7 +26039,6 @@
 .imageevent.com
 .imagefap.tv
 .images.click.in
-.images.vialoops.com
 .images0.persgroep.net
 .images2.memedroid.com
 .images6.memedroid.com
@@ -26107,19 +26056,18 @@
 .imckud.ru
 .imcnt.ru
 .imconf.ru
+.imdb.com
 .imediaproject.org
 .imega.fo
 .imei-poisk.ru
 .imereti.org
 .img-auto.ru
-.img-cache.net
 .img-lb.fireden.net
 .img-prew.com
 .img.168curry.com
 .img.4plebs.org
 .img.bccuez.com
 .img.camquit.com
-.img.clerk.com
 .img.eaxybox.com
 .img.fireden.net
 .img.gelendzhyklust.com
@@ -26144,7 +26092,6 @@
 .imgsrc.ro
 .imgsrc.ru
 .imgtaxi.com
-.imgw1.imgzona.video
 .imgwallet.com
 .imhentai.xxx
 .imhoclub.by
@@ -26193,14 +26140,12 @@
 .imperijastolov.ru
 .imperiodoscursos.online
 .imperiumgaming.net
-.imperiya.by
 .imperiyaremonta.com
 .imperiyastulev.ru
 .imperiyazla.blogspot.com
 .impetauto.ru
 .impetu-valtrix-software.com
 .impetu-valtrix.net
-.implantinfo.com
 .impnino.ru
 .import-export-base.ru
 .importacionesjl.com
@@ -26302,6 +26247,7 @@
 .independent.com.mt
 .independent.ie
 .independentgains.com
+.independentturkish.com
 .independentua.com
 .indev-group.ru
 .indevs-b.biz
@@ -26361,6 +26307,7 @@
 .industryft.com
 .industryinvaders.com
 .industryprofessionals.tech
+.indyturk.com
 .ineed.porn
 .ineedusersmore.net
 .inefex.com
@@ -26369,6 +26316,7 @@
 .inertix.pro
 .inessa-ra.ru
 .inet123.ru
+.inetprivacy.com
 .inetris.ru
 .ineximgroup.ru
 .iney-cleaning.ru
@@ -26549,7 +26497,6 @@
 .inpress.ua
 .inprinta.ru
 .inprocopy.com
-.inquiry.withpersona.com
 .inregister24.info
 .inregisters24.com
 .inroomika.ru
@@ -26631,7 +26578,6 @@
 .instantflipsystem.com
 .instantforteo-platform.com
 .instanti-quix.com
-.instantmessaging-pa.googleapis.com
 .instantminers.com
 .instantsloopsolution.com
 .instantv6-avapro.com
@@ -26647,6 +26593,7 @@
 .instawealthpro.com
 .insteppodiatry.com.au
 .inster39.ru
+.instinctmagazine.com
 .institut-bux.ru
 .instmsk.ru
 .instroymatrem.ru
@@ -26701,6 +26648,7 @@
 .interactive-environment.com
 .interactive-livecopytd.com
 .interactivebrokerlive.net
+.interactivebrokers.co.uk
 .interactivecrypto.net
 .interactiveteddybears.com
 .interactivetvweb.org
@@ -26787,7 +26735,6 @@
 .intracapxchange.com
 .intragame.com
 .intron.biz
-.intsig.net
 .intvua.com
 .inv-gida.top
 .inv-trd.com
@@ -26871,7 +26818,6 @@
 .ipadis.ru
 .ipadizer.ru
 .ipadnik.ru
-.ipair.com
 .ipay.ua
 .ipburger.com
 .ipegas.com
@@ -26884,8 +26830,8 @@
 .iphonevpn.top
 .iphronline.org
 .ipiend.gov.ua
-.ipinfo.io
 .ipksko.kz
+.ipleak.net
 .iplina-school.ru
 .ipne.ws
 .ipo-company.com
@@ -27061,10 +27007,7 @@
 .israelan.com
 .israelinfo.co.il
 .israelsp.ru
-.israeltv.to
 .isramedic.co.il
-.isrbx.com
-.isrbx.net
 .isrg-pensia.ru
 .iss.anilib.top
 .issaplus.com
@@ -27072,6 +27015,7 @@
 .issuu.com
 .ist3-1.filesor.com
 .ist8-3.filesor.com
+.istanbulculturalcenter.org
 .istanbulkumar.edu.pl
 .istanbullgbti.org
 .isterbost.ru
@@ -27211,6 +27155,7 @@
 .itstreets.in
 .itsupport74.ru
 .itteach.ru
+.itv.by
 .itv.vslines.info
 .itvertex.ru
 .itwendang.com
@@ -27748,8 +27693,6 @@
 .joker24.biz
 .jokerbombs.top
 .jokerjuicer6.top
-.jokerlivestream.net
-.jokerlivestream.org
 .jokermarket.biz
 .jokerra.top
 .jokersinvasion.top
@@ -27959,7 +27902,6 @@
 .just.stream2watch.sx
 .just4b.ru
 .justadog.ru
-.justassociates.org
 .justcartoondicks.com
 .justcommunity.com
 .justcooch.com
@@ -27972,7 +27914,6 @@
 .justgayfans.com
 .justice-journal.ru
 .justiceacademy.org
-.justicewomen.com
 .justincestporn.com
 .justlesbianpussy.com
 .justpaste.it
@@ -28107,7 +28048,6 @@
 .kabel-kz.com
 .kabinetinfo.ru
 .kabluchini.ru
-.kabobfest.com
 .kabriolet01.ru
 .kach.kz
 .kacha34.ru
@@ -28183,6 +28123,8 @@
 .kalatozov.ru
 .kaleidoscopetrust.com
 .kaleydoskop-sad.ru
+.kalifat.com
+.kalifat.io
 .kalin-vdpo.ru
 .kalina24.shop
 .kalina39.info
@@ -28461,6 +28403,7 @@
 .kavkazskoe.com
 .kavkazskoe.org
 .kavkazuzel.com
+.kavkazweb.net
 .kavpolit.com
 .kavun.city
 .kawaii-sushi.ru
@@ -28497,7 +28440,6 @@
 .kazazey0.ru
 .kazbeer.kz
 .kazbike.ru
-.kazbio.info
 .kazdamu.kz
 .kazeducation.info
 .kazenc.kz
@@ -28515,6 +28457,7 @@
 .kazporn.org
 .kazpris.ru
 .kazrc.cc
+.kaztag.kz
 .kaztube.kz
 .kazus.ru
 .kazyavki.com
@@ -28818,6 +28761,7 @@
 .kiborg.news
 .kicentr.kz
 .kichgorod.ru
+.kickassclassical.com
 .kickasstorrents.cr
 .kickasstorrents.to
 .kickdown.pro
@@ -28959,13 +28903,13 @@
 .kinkyporno.biz
 .kino.pub
 .kinobase.org
-.kinoger.co
 .kinogo.ec
 .kinogoo.cc
 .kinokopilka.pro
 .kinokrad.co
 .kinokz.net
 .kinovod.net
+.kinox.to
 .kinozal.me
 .kinozal.tv
 .kintop.ucoz.ru
@@ -29777,7 +29721,6 @@
 .kreml-nn.ru
 .kremlintours.ru
 .krentavest-app.net
-.kreonet.net
 .krep-c.ru
 .krepezh-tochtonado.ru
 .krepform.ru
@@ -29911,6 +29854,7 @@
 .krukru.ru
 .krulistal.online
 .krulistal.ru
+.krunker.io
 .krutikov-ig.ru
 .krutimseti.ru
 .krutor.org
@@ -30483,6 +30427,7 @@
 .labomedrussia.ru
 .laboratorija-prikluchenij.com
 .laboratoriosantaterezinha.com.br
+.laborrightsnow.org
 .labporn.com
 .labporn.in
 .labporn.info
@@ -30493,12 +30438,10 @@
 .labradorclubofwa.com
 .labrc.biz
 .labrc.ru
-.labs.google
 .labtarot.ru
 .labtor.tv
 .labtoriya.ru
 .labuat.com
-.labyrinthbooks.com
 .lac.vidak.icu
 .lacanapalegale.it
 .lacerta.eog.bz
@@ -30622,6 +30565,7 @@
 .lamatan-gka.co
 .lamatangka.com
 .lambdafm.point.im
+.lambdaistanbul.org
 .lambdalegal.org
 .lamibia.com
 .laminat38.ru
@@ -30899,7 +30843,6 @@
 .leftie.ru
 .lefutur39.ru
 .lega-med.ru
-.legacyapi-mtl.smtp.com
 .legacyglobalasset.com
 .legacyofathena.top
 .legadocs.ru
@@ -30921,7 +30864,6 @@
 .legalerc.biz
 .legalhemponline.com
 .legalherbalshop.com
-.legalhub.help
 .legalizer.best
 .legalizer.biz
 .legalizer.bz
@@ -31399,6 +31341,7 @@
 .lgbtqnation.com
 .lgbtru.com
 .lgbtsmi.ru
+.lgbtvacationplanners.com
 .lgcaesthetic.com
 .lgenauka.net
 .lgfilm.fun
@@ -31428,7 +31371,6 @@
 .libcbor.org
 .libcsys.com
 .liberation.fr
-.libereco.org
 .liberoferotex.net
 .libertatemlab.ru
 .liberty-vpn.ru
@@ -31440,6 +31382,7 @@
 .libgen.is
 .libgen.lc
 .libgen.li
+.libgen.life
 .libgen.me
 .libgen.proxybit.casa
 .libgen.rs
@@ -31756,6 +31699,7 @@
 .lisenok73.ru
 .liskimusey.ru
 .liskom76.ru
+.list-manage.com
 .list.kovcheg.cc
 .listbolnichnyj.info
 .listen-book.com
@@ -31818,13 +31762,13 @@
 .live-amp7.top
 .live-crazytime.com
 .live-stream365.com
-.live.aircell.cc
 .live.blogdefolie.com
 .live.ephemia.com
 .live.fyver.com
 .live.getsport.info
 .live.harleyquinnwidget.live
 .live.hentaicupid.com
+.live.kuaishou.com
 .live.mercijmsnap.com
 .live.mysnapsex.com
 .live.snap4sex.com
@@ -31895,7 +31839,6 @@
 .livesx.online
 .livetuberu.org
 .livetv-24.com
-.livetv.sx
 .livetvx.unblockweb.biz
 .livetvx.uproxy.top
 .livetvx.uproxy2.org
@@ -32036,7 +31979,7 @@
 .logikpulse.com
 .login.amd.com
 .login.by
-.login.steampowered.com
+.login.infomaniak.com
 .logiprogress.com
 .logispherex.com
 .logist.today
@@ -32139,7 +32082,6 @@
 .lookseries.online
 .lookup-id.com
 .lookw.ru
-.looper.com
 .loortcerial.icu
 .loot10.run
 .loot11.run
@@ -32573,8 +32515,6 @@
 .luminofor-kzn.ru
 .luminousmarketonline.com
 .lumipilot.com
-.lumiunited.com
-.luml.org
 .luna-ru-europa.carrd.co
 .lunacapsulehotel.ru
 .lunalobnya.ru
@@ -32604,7 +32544,6 @@
 .lurkmore.media
 .lurkmore.online
 .lurkmore.rip
-.lurkmore.to
 .lurkmore.wtf
 .lushavest.com
 .lushtera.click
@@ -33351,7 +33290,6 @@
 .maltatoday.com.mt
 .malva.tv
 .malwarebytes.com
-.malwares.com
 .malyarno-kuzovnoy.ru
 .mama-medik.ru
 .mama-vrach.com
@@ -34051,7 +33989,6 @@
 .mattbyrdhomes.com
 .matteozannisommelier.it
 .mattermost.com
-.matters.news
 .matthewokrah.com
 .matural.nl
 .mature-amateur-sex.com
@@ -34119,6 +34056,7 @@
 .max-igra.ru
 .max-platform.xyz
 .max-res.ru
+.max-workshop-store.tula.su
 .max.com
 .max.pornozona.mobi
 .maxachkala.vipster.net
@@ -34158,6 +34096,7 @@
 .maxiporn.com
 .maxizdrav.ru
 .maxknow.ru
+.maxline.by
 .maxmod.kz
 .maxpure.ru
 .maxqalcg.info
@@ -34505,6 +34444,7 @@
 .mediamoda.ru
 .mediamonstrosity.com
 .mediana-perm.ru
+.medianet.kz
 .medianova.com.ua
 .mediapartisans.info
 .mediapartisans.org
@@ -34581,7 +34521,6 @@
 .medvejatnik.com.ua
 .medvenerolog.ru
 .medway.club
-.medyascope.tv
 .medzdravservis.ru
 .meendo.net
 .meet.google.com
@@ -34856,7 +34795,6 @@
 .megweb2.com
 .meh-kozha.ru
 .mehanik54.ru
-.mehl.cloud
 .mehovoi-portal.ru
 .meijishoten.com
 .meilleur-parfum.ru
@@ -35719,14 +35657,13 @@
 .mirror.bullshit.agency
 .mirror.cyberbits.eu
 .mirror.jozz.services
+.mirror.nju.edu.cn
 .mirror1-1x.com
 .mirror1-x.com
 .mirror1.dropmail.info
 .mirror1x.com
 .mirrorbay.org
-.mirrormanager.fedoraproject.org
 .mirrors-1x.com
-.mirrors.fedoraproject.org
 .mirrors1x.com
 .mirrorstream.org
 .mirs36.ru
@@ -35792,7 +35729,6 @@
 .mistosumy.com
 .mistowen.click
 .mistral-club.ru
-.mistral.ai
 .mistresskym.com
 .mistroot.com
 .mit-bbs.com
@@ -36572,6 +36508,7 @@
 .motor-xxx-1.xyz
 .motor-zzz-3.xyz
 .motor.3012.games
+.motor1.com
 .motor911.ru
 .motor92.com
 .motoraize.rolehub.ru
@@ -36619,6 +36556,7 @@
 .mouser.com
 .moushakovka.ru
 .moushi.ca
+.moutaichina.com
 .mouuley.ru
 .mov-film.ru
 .mov.24videos.space
@@ -36638,6 +36576,7 @@
 .movie.livemy.online
 .movie.net.ru
 .movie.novosti-armenia.com
+.movie4k.to
 .moviealchemy.store
 .moviebomb.club
 .moviecrab.club
@@ -36669,6 +36608,7 @@
 .movo-stackmodesoftware.com
 .movostackmode.net
 .movpop.org
+.mowanienawisci.info
 .moxbab.com
 .moxie33coffeeco.com
 .moy-kover.ru
@@ -36802,6 +36742,7 @@
 .mprdag.ru
 .mpremia.ru
 .mprw.ru
+.mps.gov.cn
 .mps56.ru
 .mpsfond.ru
 .mpz-projector.ru
@@ -36972,7 +36913,6 @@
 .msp44.ru
 .mspoweruser.com
 .msshkola.ru
-.msss.gouv.qc.ca
 .mst51.ru
 .mstbe.com
 .mstdn.jp
@@ -37099,7 +37039,6 @@
 .multishellcorp.com
 .multitecdes247.com
 .multitest.net.ua
-.multitran.com
 .multitrustassets.com
 .multivilla.ru
 .multivinix.com
@@ -37527,7 +37466,6 @@
 .my.life-stuff.shop
 .my.litefinance.com
 .my.liteforex.eu
-.my.lllexa.cfd
 .my.love74.ru
 .my.my-hit.life
 .my.ntxpro.ai
@@ -37576,7 +37514,6 @@
 .my3on.com
 .my4.a-markets.pro
 .my4.amarkets.company
-.myabandonware.com
 .myaccesspointmarkets.com
 .myagkieokna-kazan.ru
 .myalkomir.ru
@@ -38353,7 +38290,6 @@
 .navadis.xyz
 .navalny-film.io
 .navalny.com
-.navalny.livejournal.com
 .navalny.memorial
 .navalny.shop
 .navasfin.com
@@ -38405,6 +38341,7 @@
 .nb.sochinb.net
 .nbahighlights.xyz
 .nbanapa.com
+.nbcnewyork.com
 .nbest.kyiv.ua
 .nbkazan.net
 .nbkndc.online
@@ -38732,7 +38669,6 @@
 .new-urengoy.info
 .new-vek.com
 .new-zelenograd.ru
-.new.atntvv.cc
 .new.boobsmo.re
 .new.doramalive.cc
 .new.eog.bz
@@ -38755,6 +38691,7 @@
 .newagevendor.com
 .newagro-kos.ru
 .newapparel.ru
+.newarab.com
 .newartschool.org
 .newasiantube.com
 .newauction.org
@@ -38782,7 +38719,6 @@
 .newenergy.energy
 .newequilibriumbio.com
 .newera-company.ru
-.newerastreams.com
 .newfemdomvideos.com
 .newfilms.online
 .newflairy.com
@@ -38794,6 +38730,7 @@
 .newhentai.info
 .newhit-game.ru
 .newidea95.ru
+.newinform.com
 .newipnow.com
 .newkin.online
 .newkino.info
@@ -38817,6 +38754,7 @@
 .newmvin.3dn.ru
 .newnemedik.com
 .newnestxyz.xyz
+.newnownext.com
 .newonce.ru
 .newonlineporn.com
 .newpcd.com
@@ -38828,6 +38766,7 @@
 .newracers.com
 .newrealtown.com
 .newreetro.ru
+.newreporter.org
 .newreq.ru
 .newretro-11.l1ve.online
 .newretro-119.31g.click
@@ -38996,7 +38935,6 @@
 .newsua.biz
 .newsupermariobrosu.com
 .newsvideo.su
-.newsweek.com
 .newsyou.info
 .newtatary-ru.blogspot.com
 .newtime.scrt.me
@@ -39116,6 +39054,7 @@
 .ngelpartners.com
 .nggazeta.ru
 .ngielements.com
+.ngo.pl
 .ngocn.net
 .ngp.ashoo.black
 .ngptt.ru
@@ -39207,7 +39146,6 @@
 .nikitine.ru
 .nikiton21.ru
 .nikk.agency
-.nikkei.com
 .niknews.mk.ua
 .nikoil-nn.ru
 .nikola.herrutor.site
@@ -39360,6 +39298,8 @@
 .nl.ifeelmyself.com
 .nl.sotsg.ru
 .nl.viprow.me
+.nl1.vrn36.top
+.nl3.vrn36.top
 .nldragedin.pro
 .nlirk.ru
 .nllcelmb.com
@@ -39470,7 +39410,6 @@
 .noleryo3.ru
 .nomad-teatr.kz
 .nomad.europarts.kz
-.nomad.su
 .nomadgames-kz.com
 .nomer-org.website
 .nomer-org.world
@@ -39601,7 +39540,6 @@
 .novamovie.net
 .novarealvest.com
 .novariummarket.com
-.novascotia.ca
 .novasolite.net
 .novatdhub.com
 .novatech-group.ru
@@ -39752,7 +39690,6 @@
 .nowostroykimsk.ru
 .nowvpn.info
 .nowyny.com
-.nox.tv
 .noxoponka.space
 .noxwealth.com
 .noyabrsk.vremennaya-registratsia.ru
@@ -40086,6 +40023,7 @@
 .nyfinance.ru
 .nyft-ltd.com
 .nygagii5.ru
+.nylon.com
 .nylonbilder.net
 .nyloner.com
 .nylonertop.com
@@ -40256,6 +40194,7 @@
 .ocraddict.com
 .octa-networks.com
 .octaearncrews.com
+.octagon.media
 .october29.ru
 .octobre.ru
 .octobrowser.net
@@ -40309,7 +40248,6 @@
 .odywan.ru
 .oe24.at
 .oef.org.ee
-.oek.am
 .oeskimo-russia.ru
 .oesrestaurant.com
 .off-limits.ru
@@ -40376,7 +40314,6 @@
 .ohmature.pro
 .ohmylook.ru
 .ohmyloveomg.com
-.ohmynews.com
 .ohmyswift.ru
 .ohmyz.sh
 .ohol.info
@@ -40400,6 +40337,7 @@
 .ohymdgei.com
 .oi.legal
 .oi7pd.com
+.oic-oci.org
 .oikos-atelier.ru
 .oil-edex2-ai.com
 .oil-trelytistech.com
@@ -40630,6 +40568,7 @@
 .olynera.pro
 .om-f.cc
 .om7.com
+.oma.by
 .omaah-exchange.com
 .omamaturetube.com
 .omb60.ru
@@ -40858,7 +40797,6 @@
 .ondate.com
 .ondazemi.com
 .ondep.fun
-.onderzine.com
 .ondoclub.ru
 .one-25.ru-dub.xyz
 .one-bull.com
@@ -41000,6 +40938,7 @@
 .onli.anibests.ru
 .onli.filmadventure.ru
 .onlinegambling.com
+.onliner.by
 .onlineradiobox.com
 .onlinesim.ru
 .onlinewhiteboard.com
@@ -41062,6 +41001,7 @@
 .onpress.info
 .onrifobjetbreas.com
 .onservice62.ru
+.ont.by
 .onthebench.io
 .ontheravensedge.com
 .ontivarlt.online
@@ -41147,12 +41087,12 @@
 .open2.info
 .open7000offer.com
 .openai.com
-.openai.com.cdn.cloudflare.net
 .openaiapi-site.azureedge.net
 .openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 .openaicom.imgix.net
 .openaicomproductionae4b.blob.core.windows.net
 .openalrosa.ru
+.openapi-alpha-eu01.ivideon.com
 .openarmsukraine.org
 .openartmoscow.org
 .openask.online
@@ -41190,6 +41130,7 @@
 .openssource.cc
 .openssource.info
 .openssource.org
+.opentenders.tech
 .opentir.info
 .opentmn.ru
 .opentv.media
@@ -41198,7 +41139,6 @@
 .openworksgrp.com
 .openwrt.wk.cz
 .opera-ru.info
-.opera.com
 .opera2028.ru
 .operagx.ru
 .operandhook.com
@@ -41363,7 +41303,6 @@
 .orderflowcopytrading.com
 .ordexiatitan.net
 .ordilo.org
-.ordreference.com
 .ore-one.fun
 .orehi.fun
 .orehiplus.ru
@@ -41428,7 +41367,6 @@
 .origin-style.ru
 .original-films.com
 .originalmeet.com
-.origo.hu
 .origsigarmoskva.shop
 .orion-ico.com
 .orion.eog.bz
@@ -41655,6 +41593,7 @@
 .otzovikavto.ru
 .otzyv.eu
 .otzyvy-gruzovichkov.ru
+.otzyvy.by
 .otzyvy.one
 .otzyvyrealnye.ru
 .ou.houstonweddingphotographersix.com
@@ -42064,6 +42003,7 @@
 .parsing-saitov.ru
 .part.rxsfree.com
 .partalatorrent.3dn.ru
+.partiazieloni.pl
 .partisan.super.site
 .partisanmgmt.com
 .partizan-wiki.super.site
@@ -42163,7 +42103,6 @@
 .patch-shop.com
 .patecafe.ru
 .pateck.ru
-.patent.org.hu
 .patentresearch.com
 .patentru.ru
 .path3.xtracloud.net
@@ -42241,7 +42180,6 @@
 .pbkp.com.np
 .pbm-tnp.ru
 .pbmthembimedlabs.co.za
-.pbs.twimg.com.cdn.cloudflare.net
 .pbutyaldfakdaatz.g2jweym2z70h.live
 .pbxshop.co
 .pc-architector.ru
@@ -42666,6 +42604,7 @@
 .php.su
 .phpimprove.com
 .phpinside.ru
+.phpmyadmin.net
 .phu9tami.cserver.tv
 .physcareer.ru
 .physichope.com
@@ -42798,7 +42737,6 @@
 .pini-ini-up-amp.ru
 .pini-ini-up-amp2.ru
 .pini-ini-up-amp3.ru
-.pinkarmenia.blogspot.com
 .pinkcupid.com
 .pinknews.co.uk
 .pinnaclassts.net
@@ -42865,6 +42803,7 @@
 .piratebayproxy.live
 .piratebayproxy.xyz
 .piratebayproxy1.org
+.piratpartiet.se
 .pirlotv.ch
 .pirlotv.cloud
 .pirlotv.com.mx
@@ -43000,7 +42939,6 @@
 .pkrd1.chelseamusic.ru
 .pksar.ru
 .pksovet.ru
-.pku.edu.cn
 .pkzlt.cfd
 .pl-19.ru
 .pl.ashoo.cfd
@@ -43057,6 +42995,7 @@
 .planeta-rotanga.ru
 .planeta-valenki.ru
 .planeta.press
+.planetabelarus.by
 .planetakatalog.ucoz.ru
 .planetarium35.ru
 .planetastar.ru
@@ -43161,7 +43100,6 @@
 .platzi-aihiprex-engine.com
 .plavsksosh2.ru
 .play.google.com
-.playersworld.net
 .playnintendo.com
 .plazahome.ru
 .plazmabox.ru
@@ -43226,7 +43164,6 @@
 .pm-moto.ru
 .pm-time.ru
 .pm.ashoo.bar
-.pm.by
 .pm.com.ua
 .pm.ua
 .pm.uz
@@ -43269,7 +43206,6 @@
 .pnkrental.ru
 .pnmtoken.com
 .pnpcss.com
-.pnpm.io
 .pnprefwebgoto.com
 .pnprefweblink.com
 .pnpwebnet.com
@@ -43444,7 +43380,6 @@
 .podcast17.com
 .podcastaddict.com
 .podcastrus.ru
-.podcasty.polskieradio.pl
 .poddtoppen.se
 .podelisteplom.ru
 .podii.in.ua
@@ -43499,7 +43434,6 @@
 .pogruzchik-russia.ru
 .pohod-v-gory.com
 .pohod365.ru
-.poi.mine.bz
 .point.md
 .point64.cc
 .pointfitness.ru
@@ -43659,6 +43593,7 @@
 .pollmax.ru
 .polochka.net
 .polomalbullish-remi.com
+.polovinka.by
 .polovnireketi.com
 .polovoevospitanie.fans
 .polozhenieveshej.online
@@ -43668,6 +43603,7 @@
 .polryxobotix.com
 .polska-kaliningrad.ru
 .polskiekasyna.biz
+.polskieradio.pl
 .polskij-trotuar.ru
 .polskipapa.ru
 .poltava.to
@@ -44954,12 +44890,12 @@
 .portal.bgpmon.net
 .portal.lviv.ua
 .portal.nov.ru
-.portal.odp.org.tr
 .portal.shcba.org
 .portal.switchmarkets.com
 .portal8.info
 .portalinv.org
 .portalpacienta38.ru
+.portalsamorzadowy.pl
 .portalvitrinakazgroup.live
 .portaone.com
 .portefeuillevexo-soft.com
@@ -45264,6 +45200,7 @@
 .preleafnest.com
 .preleafy.com
 .prelestno24.ru
+.premaritalsex.info
 .premiablago.ru
 .premiamuztv.ru
 .premier-dream.co
@@ -45295,6 +45232,7 @@
 .press-unity.com
 .press.lv
 .pressa.rv.ua
+.pressball.by
 .pressorg24.com
 .prestige-chain.com
 .prestige-kozha.ru
@@ -45369,6 +45307,7 @@
 .primcreduinv.com
 .primdetfond.ru
 .primdou2.ru
+.primepress.by
 .primevideo.com
 .primivannu.ru
 .primo-inviox.net
@@ -45554,6 +45493,7 @@
 .probkoscope.ru
 .probroker.finance
 .probroker.financial
+.probusiness.io
 .proc-nn.ru
 .prochainmarket.com
 .procherk.info
@@ -45701,6 +45641,7 @@
 .projectmobapp.com
 .projectmugen.ru
 .projectsurveillance.com
+.projectveritas.com
 .prok-nch.ru
 .prokat-cartake.ru
 .prokatplatevspb.ru
@@ -45994,6 +45935,7 @@
 .proxy-solutions.net
 .proxy-store.com
 .proxy-telegram.net
+.proxy.i2phides.me
 .proxy.org
 .proxy12.cfd
 .proxy6.net
@@ -46188,6 +46130,7 @@
 .publico.pt
 .publicouts.com
 .publicsociologylab.com
+.publicverdict.org
 .publicverdict.ru
 .publicxxxvideo.com
 .publish.ministryofinternet.eu
@@ -46414,6 +46357,7 @@
 .pvsz-game.shop
 .pvsz.site
 .pvt.sexy
+.pvv.nl
 .pvvrachya.site
 .pvvrachya2.site
 .pvvrachya3.site
@@ -46502,6 +46446,7 @@
 .qaxibyo4.ru
 .qazaq-alemi.kz
 .qazaq-gourmet.kz
+.qazaqtimes.com
 .qazashki.top
 .qazpay.kz
 .qazscience.kz
@@ -46569,7 +46514,6 @@
 .qptop.ru
 .qpym8.com
 .qq-new.ru
-.qq.com
 .qq.slyclub.xyz
 .qq.zonefunny.tk
 .qq2.0rnqxupw9q.com
@@ -46682,6 +46626,7 @@
 .queer-refugees.de
 .queer.de
 .queerdiary.com
+.queeringyerevan.blogspot.com
 .queerintheworld.com
 .queerintheworldshop.com
 .queerion.com
@@ -46889,6 +46834,7 @@
 .radiaragainetra.com
 .radiator-mf.ru
 .radical-plum.com
+.radicalparty.org
 .radiiskusstva.ru
 .radim-madarasz.com
 .radio-biblioteka.ru
@@ -46928,6 +46874,7 @@
 .radiotserkov.ru
 .radiowhynot.ru
 .radioxfm.ru
+.radiozet.pl
 .radiuszeroltd.com
 .radk.ru
 .radmin-vpn.pro
@@ -47523,7 +47470,6 @@
 .redshieldvpn.xyz
 .redsocks.cc
 .redsoulcandles.ru
-.redstateaccess.com
 .redstoneprivateestate.co.za
 .redtempbitvexussystem.com
 .redtorrent.org
@@ -47577,10 +47523,12 @@
 .reezka.com
 .ref-ampsecwc.com
 .ref-ampsecwc.ru
+.ref1oct.cat
 .refactoring.guru
 .refef.org
 .referatnew.ru
 .referencemen.com
+.referendum.pau.fm
 .refinanceil.com
 .refineart.icu
 .refinitiv.com
@@ -47621,8 +47569,6 @@
 .regalstreak.top
 .regard-house.ru
 .regaspect.info
-.regavim.org
-.regavim.org.il
 .regavspb.ru
 .regcentre-sibir.ru
 .regdipdoc.com
@@ -47742,7 +47688,6 @@
 .remontkvartirvsankt-peterburge.ru
 .remontobuvi-korolev.ru
 .remontstiral-master.ru
-.remote.atabasca.ch
 .remotes-world.com
 .rempostroi.ru
 .rems-tools.ru
@@ -47752,6 +47697,7 @@
 .remtehspec.ru
 .remus.ru
 .remz-alex.ru
+.remzona.by
 .ren-finthra.net
 .ren-kachestvo77.ru
 .ren-portbitnexengine.com
@@ -48256,6 +48202,7 @@
 .rka33.at
 .rka34.at
 .rka36.cc
+.rki.de
 .rkksoyuz.ru
 .rkm-donbass.ru
 .rkm.kiev.ua
@@ -48320,7 +48267,6 @@
 .roadsteambl.com
 .roamella.click
 .roamilla.click
-.roartime.xyz
 .robarobotvin.biz
 .robbin-hood.org
 .robertcarrfund.org
@@ -48761,6 +48707,7 @@
 .rpgallery.net
 .rpgboss.com
 .rpl-online.my1.ru
+.rpm.grafana.com
 .rpnd-rb.ru
 .rpnewtd.com
 .rpptula.ru
@@ -48887,6 +48834,7 @@
 .rt.parnionline.com
 .rt.porncam.biz
 .rt.pornchat.stream
+.rt.pornhub.org
 .rt.pornhub.press
 .rt.porno666.la
 .rt.pornolena.me
@@ -49061,6 +49009,7 @@
 .ru.gey-chat.com
 .ru.gidonline.bond
 .ru.girls.chat
+.ru.globalvoices.org
 .ru.goodshemaletube.com
 .ru.gov-civil-setubal.pt
 .ru.guitarsongs.club
@@ -49079,6 +49028,7 @@
 .ru.incruises.com
 .ru.indapills.org
 .ru.intercept.ws
+.ru.internews.kz
 .ru.ivisa.com
 .ru.jooble.org
 .ru.jpg4.monster
@@ -50778,6 +50728,7 @@
 .sambo39.ru
 .samchugas.ru
 .sameband.studio
+.samesexmarriage.ca
 .samfair.art
 .samibrokerage.com
 .samira-dance.ru
@@ -50960,7 +50911,6 @@
 .sat-one.info
 .satbitinterests.com
 .satcomrus.net
-.sateenkaariperheet.fi
 .satellitemarket.ru
 .satfor.pro
 .satisfactory-compensation.ru
@@ -51053,7 +51003,6 @@
 .sbatkov.com
 .sbcflint.org
 .sberacquiring.ru
-.sberbank.com
 .sberejenia.ru
 .sberkom.ru
 .sbgevorg.ru
@@ -51062,7 +51011,6 @@
 .sbmega.xyz
 .sbn-ohrana.ru
 .sbo.ua
-.sbobet.com
 .sbori-resultat.ru
 .sbornik-music.ru
 .sborniy-gruz.ru
@@ -51073,6 +51021,7 @@
 .sbrsabu.org
 .sbs-company.ru
 .sbs-group.army
+.sbs.com.au
 .sbstolica.ru
 .sbt-market.ru
 .sbt50.ru
@@ -51351,7 +51300,6 @@
 .screwbox.com
 .screwmywifeclub.com
 .script-ok.ru
-.script.google.com
 .script.viserlab.com
 .scriptone-studio.ru
 .scriptvendor.ru
@@ -51484,6 +51432,7 @@
 .securicritic.com
 .security-dex.ru
 .security-service.kz
+.security-tracker.debian.org
 .securitycbr.info
 .securityintransition.org
 .securitypolicy.ru
@@ -51728,9 +51677,6 @@
 .seriahd.top
 .seriaonline.mom
 .sericaenergylt.com
-.serienjunkies.biz
-.serienjunkies.eu
-.serienjunkies.info
 .serintcomp.com
 .seriyahd.xyz
 .serkino.com
@@ -52290,7 +52236,6 @@
 .sfomgtu.ru
 .sfqjmonlggognyvf.zx7zijikxvj8.xyz
 .sfreeporn.com
-.sfsi.org
 .sfy.com.ua
 .sg-charity.com
 .sg-dom.ru
@@ -52341,7 +52286,6 @@
 .shakeshakechristmas.top
 .shakti-shop.ru
 .shale39.ru
-.shalom.fi
 .shalovo-park.ru
 .shaltnotkill.info
 .shaman70.biz
@@ -53482,6 +53426,7 @@
 .slowoodstudios.com
 .sloznoneskazat.mave.digital
 .slprofessionalcaregivers.lk
+.sls.eff.org
 .slt.online-million-game.com
 .sluga-narodu.com
 .sluhai.club
@@ -53690,7 +53635,7 @@
 .smotrivse.online
 .smotrufilm.ru
 .smotryashka.ru
-.smp4.simplexonflux.com
+.smp12.simplex.im
 .smpchallenge.com
 .smr02.ru
 .smrbasel.ru
@@ -53812,6 +53757,7 @@
 .sobitie.com.ua
 .sobo-hd.do.am
 .sobol38.ru
+.sobor.by
 .sobor.com.ua
 .sobranie-ys.ru
 .sobrincadeiras.com.br
@@ -54169,7 +54115,6 @@
 .souz-gsm.ru
 .souz102.ru
 .sov-tokar.ru
-.sova-news.com
 .sova.news
 .sovajewels.com
 .sovanews.tv
@@ -54202,6 +54147,7 @@
 .soyzvlz.ru
 .sozanovskiy.org
 .sozavi.ru
+.sozcu.com.tr
 .sozidatelispb.ru
 .sozvezdie74.com
 .sp-65.ru
@@ -54389,7 +54335,6 @@
 .spektr46.ru
 .spektrax-aisoft.com
 .spektrnews.in.ua
-.spel.nl
 .spenoctex-app.com
 .spenoctexappsolution.com
 .speotopo.ro
@@ -54656,6 +54601,7 @@
 .sputnikcity.ru
 .sputnikfokino.ru
 .sputnikipogrom.com
+.sputniknews.cn
 .sputnikv.online
 .spv-kadastr.com
 .spvsamare.ru
@@ -54731,7 +54677,6 @@
 .sscake.biz
 .ssd.1orbceria1.icu
 .ssd.eff.org
-.sse.com.cn
 .ssecretwall.click
 .sseeddbaza.lat
 .sseeddbaza.lol
@@ -55119,6 +55064,7 @@
 .steadygrowthinsight.com
 .steakleyplumbing.net
 .steam-windows.ru
+.steam.com
 .steamfestival.ru
 .steamygamer.com
 .steel39.ru
@@ -55380,8 +55326,6 @@
 .stream.voidboost.cc
 .streamable.com
 .streamcloud.plus
-.streamcloud.press
-.streamcloud.uno
 .stredfinoria-soft.com
 .street-talk.ru
 .street-warrior.ru
@@ -55446,7 +55390,6 @@
 .strongart.work
 .strongfoam.com
 .strongholdproducts.biz
-.strongvpn.com
 .stropalshchik-obuchenie.ru
 .strovemont-trustpro.com
 .strovera.com
@@ -55626,7 +55569,6 @@
 .sukaa.ru
 .sukaaa906.buzz
 .suksesvol.org
-.sukupuolenosaamiskeskus.fi
 .sultangames-kz.kz
 .sultry-sluts.info
 .sum.turkru.im
@@ -55717,6 +55659,7 @@
 .supolka.net
 .support-groups.org
 .support-ukraine-now.webflow.io
+.support.by
 .support.cambiumnetworks.com
 .support.communigate.com
 .support.huawei.com
@@ -55754,7 +55697,6 @@
 .surorvynlurex.com
 .surovkafit.ru
 .suryabhai.in
-.suryanikadim.org
 .suschkola.ru
 .sushi-house24.ru
 .sushi-inari.ru
@@ -56011,6 +55953,7 @@
 .switch-spot-platform.net
 .switcheuraxsystem.com
 .switchitapp.com
+.switchrom.net
 .switel-russia.ru
 .switluxent-app.com
 .swks.ru
@@ -56081,7 +56024,6 @@
 .synergenex.com
 .synergy-of-beauty.ru
 .synergy.group
-.synod.im
 .syntek-ai.org
 .syntekaisoftware.com
 .syntheticearnings.com
@@ -56156,7 +56098,6 @@
 .t.lafa.ws
 .t.me
 .t.metan-russ.net
-.t.porno365.golf
 .t.rgepatitofs.ru
 .t.sulfur.top
 .t.twirpx.link
@@ -56179,6 +56120,7 @@
 .t2.lafa.ws
 .t2.the-cinema.city
 .t2.zannn.top
+.t24.com.tr
 .t25.buzz
 .t29.online
 .t3.chat
@@ -56213,6 +56155,7 @@
 .tabacov.ru
 .tabacs.ru
 .tabactorgi.net
+.tabakalera.eus
 .tabfilm.at.ua
 .tabfilm.awmzone1.pro
 .tabfilm.club
@@ -56246,6 +56189,7 @@
 .tacmedukraine.org
 .tacoburrito.ru
 .tact.today
+.tacticaltech.org
 .tadadel.ru
 .tadroga.cz
 .tadzhikskoe.org
@@ -56466,9 +56410,7 @@
 .taypalest.ru
 .tazerpro.com
 .tazovod.ru
-.tazz.tv
 .tazzporn.com
-.tazztv.io
 .tb-inform.ru
 .tb-lb.sb-cd.com
 .tb2ki.anilib.top
@@ -56487,7 +56429,6 @@
 .tc.ashoo.wtf
 .tcc93.ru
 .tcdni.ru
-.tcgateway-udp.prod.live.svc.gearsofwar.net
 .tci2016.org
 .tcmadis.ru
 .tcmayakpenza.ru
@@ -56856,7 +56797,6 @@
 .tennantinsulation.com
 .tennehumph.ru
 .tennis-burg.ru
-.tennis.stream
 .tennisi.com
 .tenora.ru
 .tenshigao.com
@@ -56871,7 +56811,6 @@
 .tenvixplus.live
 .teofilagordillo.xyz
 .teokrat.org
-.teologia.fi
 .teonanacatl.org
 .teonanakatl.org
 .teongastech.com
@@ -56944,7 +56883,6 @@
 .terrorxxx.com
 .terrus.ru
 .tersupi.uz
-.tert.am
 .tervin-axorium-app.com
 .tes-invsments.com
 .tes-la.net
@@ -57210,6 +57148,7 @@
 .thedowjonesindustrialaverage.org
 .theelitegainers.com
 .theemosex.com
+.theepochtimes.com
 .thefap.net
 .thefappening.plus
 .thefappeningblog.com
@@ -57315,8 +57254,8 @@
 .themoonrest.ru
 .themoscowtimes.com
 .themoviedb.org
+.themwl.org
 .thenaturism.xyz
-.thenerdstash.com
 .thenewspocket.com
 .thenewtab.io
 .thenewtab.support
@@ -57436,6 +57375,7 @@
 .theweddingformat.com
 .thewellwrittenwoman.com
 .thewhiteswan.co
+.thewire.in
 .thewitcher-online.ru
 .theworld.org
 .thexxxtherapist.com
@@ -57512,16 +57452,12 @@
 .thumbs1.alohatube.icu
 .thumbsnap.com
 .thunder-vpn.info
-.thunder.free-signal.com
 .thunderboltunion.uk
 .thunderpick.com
 .thuonghieunguoiviet.com
 .thyroidcancer.ru
-.thz7.net
 .ti-russia.org
 .tiaglin.com
-.tibet.cn
-.tibetpolicy.eu
 .tic-tac.fun
 .tic75.ru
 .tica-ru.ru
@@ -57594,6 +57530,7 @@
 .timehd.org
 .timenote.info
 .timepost.info
+.timer.ge
 .times.kharkiv.ua
 .timesale.top
 .timesec.biz
@@ -57801,6 +57738,7 @@
 .tochka-mira.ru
 .tochka.at
 .tochka.biz
+.tochka.by
 .tochka.net
 .tochka111.at
 .tochka24.io
@@ -57832,7 +57770,6 @@
 .tojikon.forum
 .tok-store.ru
 .tok-ukv.ru
-.tok.life
 .tokapoke56.ru
 .tokeit-nw.me
 .tokeitnow.com
@@ -57972,7 +57909,6 @@
 .topdb.ru
 .topdiski.ru
 .topdoramy.online
-.topdrawers.com
 .topdsportseg.com
 .topersoft.com
 .topevent-tchin.ru
@@ -58219,6 +58155,7 @@
 .toros-holod.ru
 .torplanets.net
 .torproject.netcologne.de
+.torproject.nl.mirrors.airvpn.org
 .torproject.org
 .torque-min.co
 .torquemada.bloground.ru
@@ -58559,6 +58496,7 @@
 .traffic-vnc.com
 .trafficgu.ru
 .trafficinterup.top
+.trafficmanager.net
 .trafficpro.io
 .trafficspan.com
 .trafinfo.xyz
@@ -58666,6 +58604,7 @@
 .transqueens.com
 .transroommates.com
 .transsexual.ru
+.transsicko.blogspot.com
 .transtecno.com
 .transtema-ru.net
 .transthumbs.com
@@ -58851,7 +58790,6 @@
 .trikop.ru
 .trikota-opt.ru
 .trikotag-lv.ru
-.triller.co
 .trillionairegame.top
 .trillionsexpertsignals.top
 .trillionware.com
@@ -59101,6 +59039,7 @@
 .trustzakaz.com
 .trustzone.online
 .truth-hounds.org
+.truthnet.org
 .truthnews.club
 .truvantaglobal.com
 .truxglide.live
@@ -59398,7 +59337,6 @@
 .turkey-gt.ru
 .turkeycappadociatour.com
 .turkeycinema.ru
-.turkeygay.net
 .turkeypurge.com
 .turkeytextile.ru
 .turkfans.tv
@@ -59857,6 +59795,7 @@
 .u168.ru
 .u24.gov.ua
 .u24.ua
+.u4.no
 .u6977.ru
 .ua-book.house
 .ua-card.com
@@ -59962,7 +59901,6 @@
 .uc-sapron.ru
 .uc.od.ua
 .uc3734.craftum.io
-.ucansupurge.org
 .ucbt-perm.ru
 .uccmma.com
 .ucctoronto.ca
@@ -60356,6 +60294,7 @@
 .unicars.rent
 .unicorngains.com
 .unicorngame.site
+.unicreditbulbank.bg
 .unicumvrn.ru
 .unidownloader.com
 .unificationmediagroup.org
@@ -60366,7 +60305,6 @@
 .unilux-radiator.ru
 .unimoscow.ru
 .unineuro.ru
-.uninterest.ing
 .union-connected.com
 .union-mc.ru
 .unionc-mc.ru
@@ -60451,6 +60389,7 @@
 .unotalone.ru
 .unoveluxappsolution.com
 .unreal-beauty.ru
+.unredacted.org
 .unrpp.school
 .unseparated.lol
 .unso.org.ua
@@ -60495,6 +60434,11 @@
 .updfund.com
 .updowntoday.com
 .updowyout.blogspot.com
+.upf-asiapacific.org
+.upf-fpu.ca
+.upf.or.kr
+.upf.org
+.upfafrica.org
 .upforex.com
 .upforex.net
 .upfy.org
@@ -60797,7 +60741,6 @@
 .utro02.tv
 .utro2023.ru
 .utrokavkaz.info
-.utronews.org
 .utronews.ru
 .utrospb.ru
 .uu.indapills.org
@@ -61246,6 +61189,7 @@
 .vashtalant.ru
 .vashtyl67.ru
 .vasilek-anapa.ru
+.vasminoh.school
 .vassermans.ru
 .vastland.ru
 .vasto-luxerix-app.com
@@ -61762,6 +61706,7 @@
 .video.ambebi.ge
 .video.apornstories.com
 .video.az
+.video.azertag.az
 .video.bigbos.name
 .video.doxysexy.com
 .video.genyt.com
@@ -61771,7 +61716,6 @@
 .video.peniks.ru
 .video.rufox.ru
 .video.sportstreamings.com
-.video.twimg.com.cdn.cloudflare.net
 .video.ultra-zone.net
 .video.weiler.rocks
 .video35.ru
@@ -61951,10 +61895,7 @@
 .violori.ru
 .viomakets.online
 .viomakets.ru
-.vipbox.lc
 .vipdrive.net
-.vipleague.im
-.vipleague.ws
 .viralporn.com
 .viralxporno.com
 .viralxxxporn.com
@@ -62259,6 +62200,7 @@
 .vluki-dk.ru
 .vlzu.ru
 .vm3724805.1nvme.had.wf
+.vm4.transmissionbt.com
 .vm96.ru
 .vmayakovsky.ru
 .vmeca.ru
@@ -62864,7 +62806,6 @@
 .vtailand.com
 .vtb24-onlin.ru
 .vtfilm.online
-.vtk.kz
 .vtk142.ru
 .vtkmarket.ru
 .vtkservice.ru
@@ -63302,7 +63243,6 @@
 .wayaway.tv
 .wayawaygo.club
 .wayawaygo.cool
-.wayfern.com
 .waygogo.cool
 .waygogo.top
 .waynakh.com
@@ -63321,6 +63261,7 @@
 .wc24.biz
 .wcfilm.online
 .wch-crossbow2019.com
+.wch-japan.org
 .wcomega.ru
 .wcontext.ru
 .wcshipments.com
@@ -63781,8 +63722,10 @@
 .wikigamki.online
 .wikigams.online
 .wikigamse.online
+.wikileaks.org
 .wikimovies.ru
 .wikiortodoncia.com
+.wikipedia.org
 .wikirussya.com
 .wikitest.ru
 .wikizero.com
@@ -64132,7 +64075,6 @@
 .wuchtcorevia.com
 .wudao.la
 .wufilm.online
-.wuhan2020.org.cn
 .wul-can9.com
 .wul-kancl.com
 .wunden.tech
@@ -65564,6 +65506,7 @@
 .www.daddylive.watch
 .www.daddysasians.com
 .www.daddysexfiles.com
+.www.daemon-tools.cc
 .www.dafaklass.com
 .www.dafont.com
 .www.daftporn.com
@@ -66112,6 +66055,7 @@
 .www.foxtube.com
 .www.fpmarkets.com
 .www.fpoxxx1.com
+.www.fr.de
 .www.francenetinfos.com
 .www.franchise-hlsgo.ru
 .www.franchisemate.com
@@ -66731,6 +66675,7 @@
 .www.hornygods.com
 .www.hornymilfpics.com
 .www.host-tracker.com
+.www.hostinger.com
 .www.hostless.club
 .www.hot-matures.net
 .www.hot-odds.com
@@ -66900,7 +66845,6 @@
 .www.instantactionsports.com
 .www.institutra.ru
 .www.intellect-ric.ru
-.www.interactivebrokers.co.uk
 .www.intercept.ws
 .www.interracial.com
 .www.interracialblowbang.com
@@ -67044,7 +66988,6 @@
 .www.kadetschool1721.ru
 .www.kaeseole.com
 .www.kaleido.ai
-.www.kalifat.com
 .www.kambohstream.online
 .www.kampungemas.com
 .www.kannabia.com
@@ -67301,6 +67244,7 @@
 .www.lgbtworldbeside.org
 .www.lh-crypto.biz
 .www.liberamidallaplastica.it
+.www.libereco.org
 .www.libok.net
 .www.librairie-sana.com
 .www.liceum-evrika.ru
@@ -67917,6 +67861,7 @@
 .www.newspot.ru
 .www.newsru.co.il
 .www.newstatar.ru
+.www.newsweek.com
 .www.nextart.com
 .www.nextdoorbuddies.com
 .www.nextdoorcasting.com
@@ -68293,7 +68238,6 @@
 .www.politicallore.com
 .www.politobraz.ru
 .www.polosedan-club.com
-.www.polskieradio.pl
 .www.polskieradio24.pl
 .www.polskifilm.ru
 .www.pomisna.info
@@ -69435,6 +69379,7 @@
 .www.terk.nl
 .www.terminal7.sbs
 .www.teros63.ru
+.www.tert.am
 .www.testosterona.blog.br
 .www.teutonichealing.com
 .www.tevas-online.link
@@ -69529,7 +69474,6 @@
 .www.timecube.com
 .www.timeexpress.ru
 .www.timekiller.com
-.www.timer.ge
 .www.timtales.com
 .www.tinygirlz.com
 .www.tinypussypics.net
@@ -69888,6 +69832,7 @@
 .www.vip-tv.org.ua
 .www.vipbish.com
 .www.vipbook.info
+.www.vipbox.lc
 .www.vipbox.live
 .www.vipboxlc.com
 .www.vipboxtv.sk
@@ -70214,6 +70159,7 @@
 .www.xtubebbw.com
 .www.xtubebdsm.com
 .www.xtudr.com
+.www.xujan.com
 .www.xv-horezeedipaif.com
 .www.xv-vid.com
 .www.xv-videos1.com
@@ -70858,6 +70804,7 @@
 .ximlab-shop.ru
 .xin1.top-sofosbuvir1.ru
 .xinpianba2.com
+.xistore.by
 .xittv.net
 .xiv.ashoo.kim
 .xix.ashoo.bike
@@ -71285,7 +71232,6 @@
 .xtremewrestlingtorrents.net
 .xtube.love
 .xuhuongmoi.com
-.xujan.com
 .xukru.org
 .xut63.com
 .xuxeneu.info
@@ -71848,12 +71794,12 @@
 .yjrrcdubrcxkbkrt.zp9o7fqxfv3m.lat
 .yk-avto.kz
 .yk14.at
+.ykop.pl
 .ykra1.cc
 .ykra2.me
 .ylanudetopdost.shop
 .yle.fi
 .ylianova.ru
-.ylilauta.org
 .ylmqo.cfd
 .ymjjzlkusutobfhe.qa5muqal0a4d.monster
 .ymlporn.net
@@ -72093,7 +72039,6 @@
 .z.nudemoon.life
 .z.protorrent.fun
 .z.vaginke.xyz
-.z.zcatt.net
 .z00y.com
 .z1.fm
 .z1.hd-1080.online
@@ -72346,7 +72291,6 @@
 .zbukl.com
 .zbyka.ru
 .zc.garilla.warszawa.pl
-.zcatt.cc
 .zceleb.com
 .zceleb.net
 .zd.tabfil.me
@@ -72473,7 +72417,6 @@
 .zergus.ru
 .zerkala.top
 .zerkalki.top
-.zerkalo.az
 .zerkalo.io
 .zerkaly.top
 .zernoru.com
@@ -72518,7 +72461,6 @@
 .zhalobi.com.ua
 .zhantaq.kz
 .zhar-ptitza101.ru
-.zharov-lox.telegramproxy.me
 .zhd.life
 .zhelezniymir27.ru
 .zheleznogorye.ru
@@ -72550,7 +72492,9 @@
 .zhk-skazka18.ru
 .zhkh-data.ru
 .zhovanniknp.com
+.zhs.globalvoices.org
 .zhsk-1.ru
+.zht.globalvoices.org
 .zhuichaguoji.org
 .zhuk.world
 .zhukovekb.ru
@@ -72716,6 +72660,7 @@
 .zona-tv2025.ru
 .zona.media
 .zona.mobi
+.zona.movie
 .zona.ru
 .zona365.ru
 .zonafilm.baby
